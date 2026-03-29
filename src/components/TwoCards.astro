@@ -1,0 +1,69 @@
+<section class="cards">
+  <div class="card1">
+    <h2 class="title">No te pierdas ninguna promo</h2>
+    <p class="parrafo">
+      Activa tu tarjeta y empieza a disfrutar de mas de 500 beneficios
+      exclusivos en tu marcas favoritas
+    </p>
+    <button class="boton">Activar mi tarjeta</button>
+  </div>
+  <div class="card1">
+    <h2 class="title">Viaja a la Copa Mundial</h2>
+    <p class="parrafo">Participa cada $100 con tarjetas Visa Banco Guayaquil</p>
+    <button class="boton">Registrate aqui</button>
+  </div>
+</section>
+
+<style>
+  .cards {
+    max-width: 1296px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 25px;
+    background-color: #fdfdfd;
+    border-radius: 25px;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
+  .card1 {
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 20px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    width: 100%;
+    box-sizing: border-box;
+}
+  .title {
+    font-size: 25px;
+  }
+  .parrafo {
+    font-size: 17px;
+  }
+
+  .boton {
+    border: none;
+    background-color: transparent;
+    text-decoration: underline;
+    color: blue;
+    font-size: 20px;
+  }
+
+  @media (max-width:786px) {
+
+    .cards {
+    max-width: 340px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    box-sizing: border-box;
+  }
+    .card1 {
+    background-color: #ffffff;
+    border-radius: 25px;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+  }
+</style>

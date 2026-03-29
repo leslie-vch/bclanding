@@ -1,0 +1,236 @@
+---
+import "@splidejs/splide/css";
+---
+
+<section>
+  <div
+    id="hero-carousel"
+    class="splide heroFondo"
+    aria-label="Carrusel de beneficios"
+  >
+    <div class="splide__track">
+      <ul class="splide__list">
+        <li class="splide__slide">
+          <img src="/hero.png"/>
+        </li>
+        <li class="splide__slide">
+          <img src="/OIP.webp"/>
+        </li>
+        <li class="splide__slide">
+          <img src="/hero.png"/>
+        </li>
+      </ul>
+    </div>
+
+    <div class="layout">
+      <div class="titulos">
+        <div class="top">
+          <div class="breadcrumb">
+            <h5>Personas /</h5>
+            <span class="dot"><span class="puntos">...</span></span>
+            <h5>/ Cuenta de Ahorros</h5>
+          </div>
+
+          <h3 class="badge">Nuevas ofertas cada semana</h3>
+        </div>
+
+        <div class="second">
+          <h1 class="title">Beneficios únicos cada semana</h1>
+
+          <div class="tres">
+            <h3 class="sub">
+              Disfruta descuentos exclusivos, cuotas sin interés y beneficios
+              únicos, solo por ser parte de Banco Guayaquil
+            </h3>
+
+            <button class="boton">Ver beneficios</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="heroControls">
+      <div class="splide__arrows"></div>
+      <ul class="splide__pagination"></ul>
+    </div>
+  </div>
+</section>
+
+<style>
+  .heroFondo {
+    position: relative;
+    max-width: 1296px;
+    height: 520px;
+    margin: 0 auto;
+    border-radius: 22px;
+    overflow: hidden;
+    margin-bottom: 25px;
+  }
+
+  .splide__track,
+  .splide__slide {
+    height: 100%;
+  }
+
+  .splide__slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .layout {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    z-index: 2;
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    background: transparent;
+  }
+
+  .titulos {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .top {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .second {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .tres {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 100;
+  }
+
+  .breadcrumb h5 {
+    margin: 0;
+    font-weight: 200;
+  }
+
+  .dot {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: rgba(161, 164, 169, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .puntos {
+    color: #fff;
+    transform: translateY(-4px);
+  }
+
+  .badge {
+    width: fit-content;
+    margin: 0;
+    padding: 5px 10px;
+    border-radius: 25px;
+    background: #fff;
+    color: #000;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  .title {
+    margin: 0;
+    color: #fff;
+    font-size: 56px;
+    line-height: 1.02;
+  }
+
+  .sub {
+    margin: 0;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 200;
+    line-height: 1.4;
+  }
+
+  .boton {
+    margin: 0;
+    padding: 14px 20px;
+    border: none;
+    border-radius: 999px;
+    background: #d2006e;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 400;
+    width: fit-content;
+    cursor: pointer;
+  }
+
+  .heroControls {
+    position: absolute;
+    left: 50%;
+    bottom: 18px;
+    transform: translateX(-50%);
+    z-index: 3;
+    display: grid;
+    grid-template-columns: 34px auto 34px;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .heroControls .splide__pagination {
+    grid-column: 2;
+    position: static;
+    margin: 0;
+    padding: 8px 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.92);
+  }
+
+  @media (max-width: 768px) {
+    .layout {
+      left: 24px;
+      right: 24px;
+      max-width: 340px;
+    }
+
+    .heroControls .splide__arrows {
+      display: none;
+    }
+  }
+</style>
+
+<script>
+  import Splide from "@splidejs/splide";
+
+  new Splide("#hero-carousel", {
+    type: "loop",
+    arrows: true,
+    pagination: true,
+    autoplay: true,
+    interval: 4000,
+    pauseOnHover: true,
+    pauseOnFocus: true,
+    speed: 800,
+    drag: true,
+  }).mount();
+</script>
